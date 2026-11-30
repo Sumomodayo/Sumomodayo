@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="288">
 <rect x="20" y="20" width="860" height="14" rx="7" ry="7" fill="#21262d"/>
-<rect x="20" y="20" width="760.2212650719049" height="14" fill="#b07219"/>
-<rect x="780.2212650719049" y="20" width="75.75817273094505" height="14" fill="#A97BFF"/>
-<rect x="855.9794378028499" y="20" width="11.34187755135917" height="14" fill="#3572A5"/>
-<rect x="867.3213153542091" y="20" width="8.875335960088963" height="14" fill="#8b949e"/>
-<rect x="876.196651314298" y="20" width="1.160382931798696" height="14" fill="#563d7c"/>
-<rect x="877.3570342460968" y="20" width="2.642965753903121" height="14" fill="#8b949e"/>
+<rect x="20" y="20" width="766.2907647922781" height="14" fill="#b07219"/>
+<rect x="786.2907647922781" y="20" width="71.14242086344314" height="14" fill="#A97BFF"/>
+<rect x="857.4331856557212" y="20" width="10.625992750098932" height="14" fill="#3572A5"/>
+<rect x="868.0591784058201" y="20" width="8.37753541185612" height="14" fill="#8b949e"/>
+<rect x="876.4367138176763" y="20" width="1.0871410456334785" height="14" fill="#563d7c"/>
+<rect x="877.5238548633098" y="20" width="2.4761451366902496" height="14" fill="#8b949e"/>
 <circle cx="30" cy="61" r="6" fill="#b07219"/>
-<text x="45" y="65" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Java 88.40%</text>
+<text x="45" y="65" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Java 89.10%</text>
 <circle cx="30" cy="89" r="6" fill="#A97BFF"/>
-<text x="45" y="93" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Kotlin 8.81%</text>
+<text x="45" y="93" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Kotlin 8.27%</text>
 <circle cx="30" cy="117" r="6" fill="#3572A5"/>
-<text x="45" y="121" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Python 1.32%</text>
+<text x="45" y="121" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Python 1.24%</text>
 <circle cx="30" cy="145" r="6" fill="#8b949e"/>
-<text x="45" y="149" fill="#c9d1d9" font-size="14" font-family="Segoe UI">GLSL 1.03%</text>
+<text x="45" y="149" fill="#c9d1d9" font-size="14" font-family="Segoe UI">GLSL 0.97%</text>
 <circle cx="30" cy="173" r="6" fill="#563d7c"/>
 <text x="45" y="177" fill="#c9d1d9" font-size="14" font-family="Segoe UI">CSS 0.13%</text>
 <circle cx="30" cy="201" r="6" fill="#8b949e"/>
-<text x="45" y="205" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Other 0.31%</text>
+<text x="45" y="205" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Other 0.29%</text>
 </svg>
