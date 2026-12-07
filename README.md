@@ -3,7 +3,7 @@
 
 ## ​ About 
 [![Discord Presence](https://lanyard.cnrad.dev/api/1237734472619659318?theme=dark&bg=1A1C1F&borderRadius=10px&hideStatus=true&hideActivity=true&hideDiscrim=true)](https://discord.com/users/875378998744580186)
-875378998744580186
+
 無能dev
 
 Visual Studio Codeの予測変換が優秀すぎて感動しました。
