@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="288">
 <rect x="20" y="20" width="860" height="14" rx="7" ry="7" fill="#21262d"/>
-<rect x="20" y="20" width="789.9150355921105" height="14" fill="#b07219"/>
-<rect x="809.9150355921105" y="20" width="52.9517361526724" height="14" fill="#A97BFF"/>
-<rect x="862.8667717447829" y="20" width="6.708225162218953" height="14" fill="#8b949e"/>
-<rect x="869.5749969070018" y="20" width="6.702361038885274" height="14" fill="#3572A5"/>
-<rect x="876.2773579458872" y="20" width="1.6101896938283875" height="14" fill="#563d7c"/>
-<rect x="877.8875476397155" y="20" width="2.1124523602844953" height="14" fill="#8b949e"/>
+<rect x="20" y="20" width="789.58612417445" height="14" fill="#b07219"/>
+<rect x="809.58612417445" y="20" width="53.28846180622197" height="14" fill="#A97BFF"/>
+<rect x="862.874585980672" y="20" width="6.7051656305864045" height="14" fill="#8b949e"/>
+<rect x="869.5797516112584" y="20" width="6.699304181800823" height="14" fill="#3572A5"/>
+<rect x="876.2790557930592" y="20" width="1.6094553078792668" height="14" fill="#563d7c"/>
+<rect x="877.8885111009384" y="20" width="2.111488899061557" height="14" fill="#8b949e"/>
 <circle cx="30" cy="61" r="6" fill="#b07219"/>
-<text x="45" y="65" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Java 91.85%</text>
+<text x="45" y="65" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Java 91.81%</text>
 <circle cx="30" cy="89" r="6" fill="#A97BFF"/>
-<text x="45" y="93" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Kotlin 6.16%</text>
+<text x="45" y="93" fill="#c9d1d9" font-size="14" font-family="Segoe UI">Kotlin 6.20%</text>
 <circle cx="30" cy="117" r="6" fill="#8b949e"/>
 <text x="45" y="121" fill="#c9d1d9" font-size="14" font-family="Segoe UI">GLSL 0.78%</text>
 <circle cx="30" cy="145" r="6" fill="#3572A5"/>
